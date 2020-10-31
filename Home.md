@@ -26,6 +26,12 @@ Before designing the app, I created user stories that reflected the domain resea
 ### Low Fidelity Prototype
 A low fidelity prototype was then designed in Adobe XD. My non-interactive low fidelity prototype only aimed to show the basic functionalities and design (from the user stories) to be tested with potential users. The two main functionalities were the meal planner and the shopping list. 
 
+<img src="https://user-images.githubusercontent.com/53453727/96151191-7df4e800-0f4e-11eb-9d64-cd950277d57d.png" width="150">
+<img src="https://user-images.githubusercontent.com/53453727/96151235-8b11d700-0f4e-11eb-81fb-c65aad02b83d.png" width="150">
+<img src="https://user-images.githubusercontent.com/53453727/96151191-7df4e800-0f4e-11eb-9d64-cd950277d57d.png" width="150">
+<img src="https://user-images.githubusercontent.com/53453727/96151247-8e0cc780-0f4e-11eb-83ef-c98035f0c87f.png" width="150">
+<img src="https://user-images.githubusercontent.com/53453727/96151244-8cdb9a80-0f4e-11eb-915a-ae2f2504436c.png" width="150">
+
 #### Testing and Evaluation
 To test the low fidelity prototype, I held a focus group with 4 participants who live in the same household to discuss how they would use the app together. Then, individual interviews were held.
 
