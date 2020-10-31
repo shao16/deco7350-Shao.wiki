@@ -86,4 +86,15 @@ As there was not enough time before the exhibit, I could not test the app for a 
 ## Discussion
 I think this app has accurately upheld the course theme of being social and mobile. Users can communicate and coordinate with each other on the app in real time. They can also use the app not only meal planning activities such as in the grocery store but anywhere they are with their mobile phones. In the future, changes I would make to the app is to allow housemates who do not cook together be able to use it too, and provide more motivation to users to continue to use the app (e.g. letting them see the actual results of their change or gamification) 
 
+## Others
 
+**Link to conference poster:** https://drive.google.com/file/d/1s_dX8dVNXtNwQ47lt9PzNVSAqtS9wO6q/view?usp=sharing <br>
+**Link to promotional video:** https://youtu.be/LRwUXv4MULc
+
+**References:** 
+
+Cristóbal, J., Castellani, V., Manfredi, S., & Sala, S. (2018). Prioritizing and optimizing sustainable measures for food waste prevention and management. Waste Management, 72, 3-16. https://doi.org/10.1016/j.wasman.2017.11.007 <br>
+Ganglbauer, E., Fitzpatrick, G., & Molzer, G. (2012). Creating Visibility: Understanding the Design Space for Food Waste. In Proceedings of the 11th International Conference on Mobile and Ubiquitous Multimedia (pp. 1–10). https://doi.org/10.1145/2406367.2406369 <br>
+Revilla, B., & Salet, W. (2018). The social meaning and function of household food rituals in preventing food waste. Journal Of Cleaner Production, 198, 320-332. https://doi.org/10.1016/j.jclepro.2018.06.038 <br>
+Stefan, V., van Herpen, E., Tudoran, A., & Lähteenmäki, L. (2013). Avoiding food waste by Romanian consumers: The importance of planning and shopping routines. Food Quality And Preference, 28(1), 375-381. https://doi.org/10.1016/j.foodqual.2012.11.001 <br>
+von Kameke, C., & Fischer, D. (2018). Preventing household food waste via nudging: An exploration of consumer perceptions. Journal Of Cleaner Production, 184, 32-40. https://doi.org/10.1016/j.jclepro.2018.02.131 <br>
