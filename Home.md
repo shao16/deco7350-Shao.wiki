@@ -6,6 +6,11 @@ Studies show that domestic household waste contributes to the highest volume of 
 
 ## Domain Research
 
+**Initial interviews and research on sub-domain:** 
+* https://drive.google.com/file/d/144WKasRPwSUFvwxEOrjZHoinWxKbGj22/view?usp=sharing <br>
+* https://docs.google.com/document/d/1F_rkerF0kWoCFRWSMTjfDwVwwoO0mbSt6bPae3Sd5g8/edit?usp=sharing
+* https://docs.google.com/document/d/1kEsftqG_ennpuWbDYgPJ9HDEXhOTDs2XwaPNjyUlzwM/edit?usp=sharing
+
 #### Problem Space 
 From the domain research, I found that households are buying more food than necessary because of bad food management and bad coordination between housemates. Bad management is not always due to negligence but can be because of the high demands of everyday life. In the interviews conducted, participants talked about their huge workload when studying or working, which prevented them from being more attentive to their food waste. Furthermore, insufficient communication with the people in their household made the process of purchasing food complicated and disorganised. 
 
@@ -23,6 +28,8 @@ The app aims to guides housemates’ behaviours by assisting in the collaborativ
 #### User stories
 Before designing the app, I created user stories that reflected the domain research that I have done. It makes it easier for me to see what the users want to do and accomplish with the app. These user stories were changed throughout the design process according to feedback obtained from user testing sessions.
 
+User stories: https://docs.google.com/document/d/1s8L20LMGVyyv0V0Y1OJI-4IkqCxxkxQV_umO3PosstY/edit?usp=sharing
+
 ### Low Fidelity Prototype
 A low fidelity prototype was then designed in Adobe XD. My non-interactive low fidelity prototype only aimed to show the basic functionalities and design (from the user stories) to be tested with potential users. The two main functionalities were the meal planner and the shopping list. 
 
@@ -32,7 +39,12 @@ A low fidelity prototype was then designed in Adobe XD. My non-interactive low f
 <img src="https://user-images.githubusercontent.com/53453727/96151247-8e0cc780-0f4e-11eb-83ef-c98035f0c87f.png" width="150">
 <img src="https://user-images.githubusercontent.com/53453727/96151244-8cdb9a80-0f4e-11eb-915a-ae2f2504436c.png" width="150">
 
+Stand- up (week 8) Feedback: https://docs.google.com/document/d/1ZiSJ2FTel7nTcoprlTYkmj38uQGAJ5_2u_fQeElgbkY/edit?usp=sharing
+
 #### Testing and Evaluation
+
+Testing documentation link: https://docs.google.com/document/d/1TW8fFvfyQtO9KOuRVFxToR2ZhquYkW3fn9nJpczjVfc/edit?usp=sharing
+
 To test the low fidelity prototype, I held a focus group with 4 participants who live in the same household to discuss how they would use the app together. Then, individual interviews were held.
 
 **Aim:** To determine whether the app will be enough to allow the users to reduce the amount of their household food waste and to understand how the users would interact with the app and obtain feedback on how to improve the functionality.
@@ -49,7 +61,19 @@ It was hard to obtain feedback on whether it will reduce food waste as it was no
 ### High Fidelity Prototype
 Changes were made to the functionalities from the feedback of the low fidelity prototype. Then, it was developed and uploaded to UQcloud. The system is interactive and connected to a database which would allow user testing to be more complete. Instead of simulating interaction, the prototype can be used by the testing participants to use it in their everyday life to get actual results. Four user accounts were created for the testing participants to use.
 
+<img src="https://user-images.githubusercontent.com/53453727/97771340-84f33b80-1b87-11eb-93be-f447257bba8f.jpg" width="150">
+<img src="https://user-images.githubusercontent.com/53453727/97771345-8c1a4980-1b87-11eb-8e4e-debb8691811c.jpg" width="150">
+<img src="https://user-images.githubusercontent.com/53453727/97771342-87559580-1b87-11eb-95ac-95daa40ed0dc.jpg" width="150">
+<img src="https://user-images.githubusercontent.com/53453727/97771343-891f5900-1b87-11eb-9043-8d0a79e6c201.jpg" width="150">
+
+Link to site: https://homemeals.uqcloud.net/index.php?user_id=1
+
+**Stand- up (week 10) Feedback:** https://docs.google.com/document/d/1ZiSJ2FTel7nTcoprlTYkmj38uQGAJ5_2u_fQeElgbkY/edit?usp=sharing
+
 #### User testing/ Evaluation
+
+Testing documentation link: https://docs.google.com/document/d/1TW8fFvfyQtO9KOuRVFxToR2ZhquYkW3fn9nJpczjVfc/edit?usp=sharing
+
 The same 4 participants from the low fidelity prototype user testing were given the website to test it for three days. After, I held interviews to talk about their experience with it. I was also able to see what meals and grocery items they entered into the system and how they coordinated. 
 
 **Aim:** To know how and where they used it on a day-to-day basis. Also, to obtain insights on whether the app promoted coordination and collaboration and improved their behaviour of managing their food to prevent waste.
