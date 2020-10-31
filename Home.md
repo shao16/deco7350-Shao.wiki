@@ -84,6 +84,9 @@ In three days, there were 4 meals created and 18 items on the shopping list. The
 As there was not enough time before the exhibit, I could not test the app for a more extended amount of time. I would have been able to obtain more experiences of the participants with the app and provide more insights on how it prevented household food waste. Furthermore, as I could not measure the amount of waste generated in the household before and after using the app, there was no quantitative data that showed the decrease in food waste. I could only see the actions made by the participants that would prevent household food waste.
 
 ## Discussion
+
+Application of Social & Mobile Theory: https://docs.google.com/document/d/1oH3RYfbcQ0EJfhAmTl56D-DLqHoTxSQeYozz4qpoy_E/edit?usp=sharing
+
 I think this app has accurately upheld the course theme of being social and mobile. Users can communicate and coordinate with each other on the app in real time. They can also use the app not only meal planning activities such as in the grocery store but anywhere they are with their mobile phones. In the future, changes I would make to the app is to allow housemates who do not cook together be able to use it too, and provide more motivation to users to continue to use the app (e.g. letting them see the actual results of their change or gamification) 
 
 ## Others
