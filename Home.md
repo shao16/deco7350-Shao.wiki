@@ -6,7 +6,7 @@ Studies show that domestic household waste contributes to the highest volume of 
 
 ## Domain Research
 
-**Initial interviews:** 
+**Initial interviews and survey:** 
 * https://drive.google.com/file/d/144WKasRPwSUFvwxEOrjZHoinWxKbGj22/view?usp=sharing <br>
 * https://docs.google.com/document/d/1F_rkerF0kWoCFRWSMTjfDwVwwoO0mbSt6bPae3Sd5g8/edit?usp=sharing
 
