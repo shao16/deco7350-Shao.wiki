@@ -6,10 +6,9 @@ Studies show that domestic household waste contributes to the highest volume of 
 
 ## Domain Research
 
-**Initial interviews and research on sub-domain:** 
+**Initial interviews:** 
 * https://drive.google.com/file/d/144WKasRPwSUFvwxEOrjZHoinWxKbGj22/view?usp=sharing <br>
 * https://docs.google.com/document/d/1F_rkerF0kWoCFRWSMTjfDwVwwoO0mbSt6bPae3Sd5g8/edit?usp=sharing
-* https://docs.google.com/document/d/1kEsftqG_ennpuWbDYgPJ9HDEXhOTDs2XwaPNjyUlzwM/edit?usp=sharing
 
 #### Problem Space 
 From the domain research, I found that households are buying more food than necessary because of bad food management and bad coordination between housemates. Bad management is not always due to negligence but can be because of the high demands of everyday life. In the interviews conducted, participants talked about their huge workload when studying or working, which prevented them from being more attentive to their food waste. Furthermore, insufficient communication with the people in their household made the process of purchasing food complicated and disorganised. 
