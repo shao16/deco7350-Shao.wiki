@@ -2,7 +2,7 @@
 
 **Group Domain:** Household waste management <br>
 
-Studies show that domestic household waste contributes to the highest volume of all types of waste generated and, in a household, up to 40% of waste is food. Food waste is often overlooked by people yet easily prevented. In the waste management hierarchy, prevention is shown to be the best method of reducing waste. Reducing the amount of food purchased will reduce any future wastage of food. Therefore, I planned to focus on a sub-domain of preventing household food waste before purchase.
+Studies show that domestic household waste contributes to the highest volume of all types of waste generated and, in a household, up to 40% of waste is food. Food waste is often overlooked by people yet can be easily prevented. In the waste management hierarchy, prevention is shown to be the best method of reducing waste. Reducing the amount of food purchased will reduce any future wastage of food. Therefore, I plan to focus on a sub-domain of preventing household food waste before purchase.
 
 ## Domain Research
 
@@ -20,7 +20,7 @@ In the research into current technologies that solve this problem, I discovered 
 
 My concept is a mobile app that is a combination of a meal planner and a shopping list. Housemates from the same household will share all details of meals and grocery items in the shopping list. 
 
-The app aims to guides housemates’ behaviours by assisting in the collaborative planning of their meals and purchases to reduce household food waste even before groceries are purchased. To prevent necessary purchases, I went a step backwards to also focus on their meals as with the efficient planning of meals, they would know what groceries to purchase. Furthermore, housemates must be able to use it anywhere and anytime they like (e.g. in the bus on the way to class, at work) to allow them to juggle their time with their busy everyday schedules and food planning.
+The app aims to guides housemates’ behaviours by assisting in the collaborative planning of their meals and purchases to reduce household food waste even before groceries are purchased. To prevent unnecessary purchases, I went a step backwards to also focus on their meals as with the efficient planning of meals, they would know what groceries to purchase. Furthermore, housemates must be able to use it anywhere and anytime they like (e.g. in the bus on the way to class, at work) to allow them to juggle their time with their busy everyday schedules and food planning.
 
 ## Design Process
 
@@ -78,7 +78,7 @@ The same 4 participants from the low fidelity prototype user testing were given 
 **Aim:** To know how and where they used it on a day-to-day basis. Also, to obtain insights on whether the app promoted coordination and collaboration and improved their behaviour of managing their food to prevent waste.
 
 **Results**
-In three days, there were three meals created and 18 items on the shopping list. The participants used it to plan out their meals and looked at the shopping list when grocery shopping. They used the app in different situations, such as in the bus, at home, at work, etc. In conclusion, I think the app did help with preventing household food waste before purchase. It solved the problem by allowing the users to coordinate food-related activities with each other and prevented them from buying more food than necessary.  It also prevented general household waste which was not expected. 
+In three days, there were 4 meals created and 18 items on the shopping list. The participants used it to plan out their meals and looked at the shopping list when grocery shopping. They used the app in different situations, such as in the bus, at home, at work, etc. In conclusion, I think the app did help with preventing household food waste before purchase. It solved the problem by allowing the users to coordinate food-related activities with each other and prevented them from buying more food than necessary. It also prevented general household waste (plastic containers, plastic bags from takeaway) which was not what I expected. 
 
 #### Limitations
 As there was not enough time before the exhibit, I could not test the app for a more extended amount of time. I would have been able to obtain more experiences of the participants with the app and provide more insights on how it prevented household food waste. Furthermore, as I could not measure the amount of waste generated in the household before and after using the app, there was no quantitative data that showed the decrease in food waste. I could only see the actions made by the participants that would prevent household food waste.
